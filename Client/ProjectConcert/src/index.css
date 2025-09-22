@@ -1,0 +1,40 @@
+#mainbody ,#adminRoot,#singleticket,#signup,#notification ,#editConcert,#adminsingleConcert,#concertcreate,#tickets,#singleuser,#login ,#concerts ,#singleconcert,#about,#contact,#profile,#settings,#changepassword,#book,#adminhome,#adminuser{
+ 
+  margin-top: 8rem;
+ 
+}*{
+  font-family:'Cambria, Cochin, Georgia, Times, 'Times New Roman', serif';
+  color:white
+}#body{
+     background-color: black;
+}#header{
+
+  width: 100%;
+  
+}
+.glow-text {
+  color: #0080ff; /* neon green */
+  text-shadow: 0 0 5px #0080ff,
+               0 0 10px #0080ff,
+               0 0 20px #0080ff,
+               0 0 40px #0080ff;
+}#img{
+   background: linear-gradient(to bottom, #003366 0%, #000000 100%);
+}#card{
+   background: linear-gradient(to bottom, #003300 0%, #009933 100%);
+}
+
+#tickets{
+  height:"1300px"
+}
+#concertimg:hover{
+  
+  transform: scale(1.2); 
+  transition: transform 0.5s ease-in-out; 
+  
+}
+body{
+  background-color: #000000;
+  height: 100vh;
+}
+
